@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard">
+     <nav class="navbar">
+  <div class="nav-left">
+    <div class="logo">◈Cognify</div>
+      <div class="nav-links">
+        <button class="active">Dashboard</button>
+        <button>Calendar</button>
+        <button>Messages</button>
+        <button>Resources</button>
+      </div>
+    </div>
+    </div>
+     </nav>
+      <section class="heading">
+      <h1>Project Management Overview</h1>
+      <button class="new-task">＋New task</button>
+    </section>
+    <div>
+    <section class="top-cards">
+      <div class ="card">
+        <div class="card-top">
+          <div class="stat-title">
+            <div class="icon green">▣</div>
+            <h2>Active<br />Projects</h2>
+          </div>
+          <div class="arrow">↗</div>
+        </div>
+        <div>
+          <span class="number">426</span>
+          <span class="change-down">↓ 12%</span>
+        </div>
+        <div class="card-bottom">
+          <span class="small-text">♾ Dynamic of changes</span>
+          <span class="tag">Monthly</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-top">
+          <div class="stat-title">
+            <div class="icon blue">▤</div>
+            <h2>Total<br />Tasks</h2>
+          </div>
+          <div class="arrow">↗</div>
+        </div>
+
+        <div>
+          <span class="number">1234</span>
+          <span class="change-up">↑ 23%</span>
+        </div>
+
+        <div class="card-bottom">
+          <span class="small-text">♾ Dynamic of changes</span>
+          <span class="tag">Monthly</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-top">
+          <div class="stat-title">
+            <div class="icon pink">♧</div>
+            <h2>Team<br />Members</h2>
+          </div>
+          <div class="arrow">↗</div>
+        </div>
+
+        <span class="number">102</span>
+
+        <div class="card-bottom">
+          <span class="small-text">Manage Customers</span>
+          <span class="tag">＋ 👨 👩</span>
+        </div></div>
+    </section>
+   <section class="bottom-cards">
+
+  <!-- Task Progress -->
+  <div class="card task-card">
+    <h2>Task Progress</h2>
+
+    <div class="task-layout">
+      <div class="progress-left">
+        <div>
+          <div class="number">70%</div>
+          <p class="small-text">Average task progress</p>
+        </div>
+
+        <div class="bars">
+          <div class="bar bar-one">205</div>
+          <div class="bar bar-two">106</div>
+          <div class="bar bar-three">168</div>
+        </div>
+      </div>
+
+      <div class="legend">
+        <div class="legend-item">
+          <div class="legend-dot pink">▤</div>
+          <span>Development<br><strong>87%</strong></span>
+        </div>
+
+        <div class="legend-item">
+          <div class="legend-dot blue">✎</div>
+          <span>Design<br><strong>36%</strong></span>
+        </div>
+
+        <div class="legend-item">
+          <div class="legend-dot green">A/B</div>
+          <span>Testing<br><strong>78%</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Status -->
+  <div class="card status-card">
+    <div class="card-top">
+      <h2>Project Status</h2>
+      <span class="tag">∑ &nbsp; %</span>
+    </div>
+
+    <div class="donut-area">
+      <div class="donut">
+        <strong>426</strong>
+        <span class="small-text">projects</span>
+      </div>
+    </div>
+
+    <div class="progress-group">
+      <div class="progress-row">
+        <div class="progress-label">
+          <span>Completed</span>
+          <span>215/426</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 53%; background: #0bad31;"></div>
+        </div>
+      </div>
+
+      <div class="progress-row">
+        <div class="progress-label">
+          <span>In progress</span>
+          <span>68/426</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 16%; background: #f52a88;"></div>
+        </div>
+      </div>
+
+      <div class="progress-row">
+        <div class="progress-label">
+          <span>Upcoming</span>
+          <span>143/426</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 34%; background: #1675ed;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Productivity Trend -->
+  <div class="card trend-card">
+    <div class="card-top">
+      <h2>Productivity Trend</h2>
+      <span class="tag">▣ Daily⌄</span>
+    </div>
+
+    <div class="chart">
+      <div class="chart-lines">
+        <div class="line blue-line"></div>
+        <div></div>
+        <div class="line pink-line"></div>
+      </div>
+
+      <div class="days">
+        <span class="day">Mon</span>
+        <span class="day">Tue</span>
+        <span class="day active-day">Wed</span>
+        <span class="day">Thu</span>
+        <span class="day">Fri</span>
+      </div>
+    </div>
+
+    <div class="time-details">
+      <div>
+        <span class="small-text">Total active time</span>
+        <h3>126h 58m</h3>
+      </div>
+
+      <div>
+        <span class="small-text">Total pause time</span>
+        <h3>9h 45m</h3>
+      </div>
+    </div>
+  </div>
+
+</section>
+</main>
+</body>
+</html>
