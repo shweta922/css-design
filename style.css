@@ -311,15 +311,15 @@ body {
   justify-content: center;
   border-radius: 50%;
   background:
-    radial-gradient(white 58%, transparent 59%),
-    conic-gradient(
-      #0caf38 0deg 145deg,
-      white 145deg 155deg,
-      #f72b89 155deg 240deg,
-      white 240deg 250deg,
-      #2478ef 250deg 340deg,
-      white 340deg 360deg
-    );
+  radial-gradient(white 58%, transparent 59%),
+  conic-gradient(
+    #0caf38 0deg 200deg,
+    white 200deg 202deg,
+    #2478ef 202deg 300deg,
+    white 300deg 302deg,
+    #f72b89 302deg 358deg,
+    white 358deg 360deg
+  );
 }
 
 .donut strong {
