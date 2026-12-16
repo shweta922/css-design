@@ -1,7 +1,7 @@
  
 async function apicall() {
-    try {
-        const response = await fetch("https://dummyjson.com/products");
+   try {
+        const response = await fetch("https://dummyjson1.com/products");
 
         const data = await response.json();
 
@@ -23,6 +23,8 @@ async function apicall() {
     }
     catch(error) {
         console.log(error);
+        const table = document.getElementById("tableData");
+         table.innerHTML ="Api is not responding"
     }
 }
 
