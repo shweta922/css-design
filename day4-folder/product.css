@@ -147,3 +147,38 @@ tr:hover {
         width: calc(100% - 75px);
     }
 }
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 30px;
+        padding: 15px 5px;
+    }
+
+    .main {
+        margin-left: 25px;
+        width: calc(100% - 60px);
+        padding: 8px;
+    }
+
+    .product-table {
+        overflow-x: hidden;
+    }
+
+    table {
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    th, td {
+        padding: 6px 2px;
+        font-size: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    .out, .available {
+        padding: 3px;
+        font-size: 7px;
+        white-space: normal;
+    }
+}
