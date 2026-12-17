@@ -1,7 +1,7 @@
  
 async function apicall() {
    try {
-        const response = await fetch("https://dummyjson1.com/products");
+        const response = await fetch("https://dummyjson.com/products");
 
         const data = await response.json();
 
@@ -10,11 +10,13 @@ async function apicall() {
         data.products.forEach(product => {
 
             table.innerHTML += `
-                <tr>
+                <tr class="product-row">
+
                     <td>${product.id}</td>
                     <td>${product.title}</td>
                     <td>${product.price}</td>
                     <td>${product.category}</td>
+                    <td><span class="available">Available</span></td>
                 </tr>
             `;
 
