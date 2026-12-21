@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings Dashboard</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="new.css">
+</head>
+
+<body>
+    <input type="checkbox" id="menu-toggle" checked>
+    <input type="checkbox" id="theme-toggle">
+
+    <div class="main-container">
+        <aside class="icon-sidebar">
+            <label for="menu-toggle" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <div class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <a href="#">
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <a href="#">
+                <i class="fa-solid fa-chart-line"></i>
+            </a>
+            <a href="#">
+                <i class="fa-solid fa-folder"></i>
+            </a>
+            <a href="#">
+                <i class="fa-solid fa-users"></i>
+            </a>
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+            </a>
+            <div class="bottom-icons">
+                <a href="#">
+                    <i class="fa-solid fa-circle-question"></i>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-bell"></i>
+                </a>
+                 <div class="theme-toggle">
+                    <label for="theme-toggle" class="toggle-label">
+                        <i class="fa-solid fa-sun sun"></i>
+                        <i class="fa-solid fa-moon moon"></i>
+                        <span class="toggle-ball"></span>
+                    </label>
+                </div>
+            </div>
+        </aside>
+        <aside class="settings-sidebar">
+            <div class="sidebar-header">
+                <h2>Settings</h2>
+                <label for="menu-toggle" class="close-btn">
+                    <i class="fa-solid fa-xmark"></i>
+                </label>
+            </div>
+            <div class="profile">
+                <img src="https://i.pravatar.cc/100" alt="Profile">
+                <div>
+                    <h4>Shweta Choudhary</h4>
+                    <p>shweta@example.com</p>
+                </div>
+            </div>
+            <nav class="settings-nav">
+                <a href="#" class="active">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-credit-card"></i>
+                    <span>Billing</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Security</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-bell"></i>
+                    <span>Notifications</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>Email alerts</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-palette"></i>
+                    <span>Appearance</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-plug"></i>
+                    <span>Integrations</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-code"></i>
+                    <span>API</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="footer-profile">
+                    <img src="https://i.pravatar.cc/100?img=47" alt="User">
+                    <div>
+                        <h4>Shweta</h4>
+                        <p>Free Plan</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
