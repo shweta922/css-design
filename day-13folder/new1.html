@@ -1,54 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Settings Dashboard</title>
+    <title>Release Dashboard</title>
 
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
-    <link rel="stylesheet" href="new.css">
+    <link rel="stylesheet" href="new1.css">
 </head>
 
 <body>
+
     <input type="checkbox" id="menu-toggle" checked>
     <input type="checkbox" id="theme-toggle">
 
     <div class="main-container">
+
+        <!-- ICON SIDEBAR -->
         <aside class="icon-sidebar">
+
             <label for="menu-toggle" class="menu-btn">
                 <i class="fa-solid fa-bars"></i>
             </label>
+
             <div class="logo">
                 <i class="fa-solid fa-layer-group"></i>
             </div>
-            <a href="#">
-                <i class="fa-solid fa-house"></i>
-            </a>
-            <a href="#">
-                <i class="fa-solid fa-chart-line"></i>
-            </a>
-            <a href="#">
-                <i class="fa-solid fa-folder"></i>
-            </a>
-            <a href="#">
-                <i class="fa-solid fa-users"></i>
-            </a>
-            <a href="#">
-                <i class="fa-solid fa-gear"></i>
-            </a>
+
+            <a href="#"><i class="fa-solid fa-house"></i></a>
+            <a href="#"><i class="fa-solid fa-chart-line"></i></a>
+            <a href="#"><i class="fa-solid fa-folder"></i></a>
+            <a href="#"><i class="fa-solid fa-users"></i></a>
+            <a href="#"><i class="fa-solid fa-gear"></i></a>
+
             <div class="bottom-icons">
-                <a href="#">
-                    <i class="fa-solid fa-circle-question"></i>
-                </a>
-                <a href="#">
-                    <i class="fa-solid fa-bell"></i>
-                </a>
-                 <div class="theme-toggle">
+                <a href="#"><i class="fa-solid fa-circle-question"></i></a>
+                <a href="#"><i class="fa-solid fa-bell"></i></a>
+
+                <div class="theme-toggle">
                     <label for="theme-toggle" class="toggle-label">
                         <i class="fa-solid fa-sun sun"></i>
                         <i class="fa-solid fa-moon moon"></i>
@@ -56,65 +47,260 @@
                     </label>
                 </div>
             </div>
+
         </aside>
+
+        <!-- SETTINGS SIDEBAR -->
         <aside class="settings-sidebar">
+
             <div class="sidebar-header">
                 <h2>Settings</h2>
                 <label for="menu-toggle" class="close-btn">
                     <i class="fa-solid fa-xmark"></i>
                 </label>
             </div>
+
             <div class="profile">
                 <img src="https://i.pravatar.cc/100" alt="Profile">
+
                 <div>
                     <h4>Shweta Choudhary</h4>
                     <p>shweta@example.com</p>
                 </div>
             </div>
+
             <nav class="settings-nav">
                 <a href="#" class="active">
                     <i class="fa-regular fa-user"></i>
                     <span>Profile</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-regular fa-credit-card"></i>
                     <span>Billing</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-solid fa-lock"></i>
                     <span>Security</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-regular fa-bell"></i>
                     <span>Notifications</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-regular fa-envelope"></i>
                     <span>Email alerts</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-solid fa-palette"></i>
                     <span>Appearance</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-solid fa-plug"></i>
                     <span>Integrations</span>
                 </a>
+
                 <a href="#">
                     <i class="fa-solid fa-code"></i>
                     <span>API</span>
                 </a>
             </nav>
+
             <div class="sidebar-footer">
                 <div class="footer-profile">
                     <img src="https://i.pravatar.cc/100?img=47" alt="User">
+
                     <div>
                         <h4>Shweta</h4>
                         <p>Free Plan</p>
                     </div>
                 </div>
             </div>
+
         </aside>
+
+        <!-- MAIN RELEASE DASHBOARD -->
+        <main class="release-dashboard">
+
+            <!-- LEFT COLUMN -->
+            <section class="left-column">
+
+                <!-- DECISION CARD -->
+                <div class="decision-card">
+
+                    <p class="small-heading">[ DECISION ]</p>
+
+                    <div class="donut">
+                        <div class="donut-inner">
+                            <span>3/5</span>
+                        </div>
+                    </div>
+
+                    <h3>checks clear</h3>
+
+                    <p class="decision-status">
+                        3 DONE · 1 IN PROGRESS · 1 WAITING
+                    </p>
+
+                </div>
+
+                <!-- RELEASE MANAGER -->
+                <div class="manager-card">
+
+                    <p class="small-heading">[ DECISION OWNER ]</p>
+
+                    <h2>Release manager</h2>
+
+                    <a href="#" class="request-btn">
+                        Request sign-off
+                        <span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- RIGHT CONTENT -->
+            <section class="right-column">
+
+                <!-- RELEASE TIMELINE -->
+                <div class="timeline-card">
+
+                    <div class="release-info">
+                        <h1>Release 4.2.0</h1>
+                        <p>TARGET THU 19 NOV</p>
+                        <p>STAGE 3/4 - SIGN-OFF</p>
+                    </div>
+
+                    <div class="timeline">
+
+                        <div class="timeline-step completed">
+                            <span class="dot"></span>
+                            <p>CUT</p>
+                        </div>
+
+                        <div class="timeline-step completed">
+                            <span class="dot"></span>
+                            <p>TEST</p>
+                        </div>
+
+                        <div class="timeline-step current">
+                            <span class="now">NOW</span>
+                            <span class="dot"></span>
+                            <p>SIGN-OFF</p>
+                        </div>
+
+                        <div class="timeline-step">
+                            <span class="dot"></span>
+                            <p>SHIP</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- BOTTOM CARDS -->
+                <div class="cards-row">
+
+                    <!-- CHECKLIST CARD -->
+                    <div class="checklist-card">
+
+                        <div class="card-label">
+                            <span>[ CLEARED ]</span>
+                            <span>3 OF 5</span>
+                        </div>
+
+                        <h2>Go / no-go checklist</h2>
+
+                        <div class="check-list">
+
+                            <div class="check-item">
+                                <div class="check-name">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Migrations reviewed</span>
+                                </div>
+                                <span class="status">DONE</span>
+                            </div>
+
+                            <div class="check-item">
+                                <div class="check-name">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Staging smoke tests</span>
+                                </div>
+                                <span class="status">PASSING</span>
+                            </div>
+
+                            <div class="check-item">
+                                <div class="check-name">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Rollback plan attached</span>
+                                </div>
+                                <span class="status">DONE</span>
+                            </div>
+
+                        </div>
+
+                        <p class="card-footer-text">
+                            Every check has one owner and one status.
+                        </p>
+
+                    </div>
+
+                    <!-- OPEN CARD -->
+                    <div class="open-card">
+
+                        <div class="card-label">
+                            <span>[ OPEN ]</span>
+                            <span>2 OF 5</span>
+                        </div>
+
+                        <h2>Still open before go</h2>
+
+                        <div class="open-list">
+
+                            <div class="open-item">
+                                <div class="open-name">
+                                    <span class="radio active"></span>
+                                    <span>Changelog drafted</span>
+                                </div>
+
+                                <span class="open-status">
+                                    IN PROGRESS
+                                </span>
+                            </div>
+
+                            <div class="open-item">
+                                <div class="open-name">
+                                    <span class="radio"></span>
+                                    <span>Security sign-off</span>
+                                </div>
+
+                                <span class="waiting-status">
+                                    WAITING ON 1 REVIEWER
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <p class="open-footer">
+                            2 checks still open before go.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
     </div>
+
 </body>
-</html>
