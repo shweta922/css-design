@@ -739,7 +739,7 @@ body {
     font-size: 10px;
     letter-spacing: 1px;
     white-space: nowrap;
-
+    text-wrap:wrap;
     padding: 10px 13px;
     border-radius: 25px;
 }
